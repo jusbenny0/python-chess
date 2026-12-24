@@ -4,6 +4,7 @@ on:
   push:
     branches:
       - main
+      - ci/pgn-semicolon-comments-v2
     tags:
       - v*.*.*
   pull_request:
